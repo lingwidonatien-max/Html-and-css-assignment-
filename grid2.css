@@ -1,0 +1,139 @@
+#section
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(14, 3, 5, 0.116);
+}
+.header{
+    display: flex;
+    justify-content:space-between ;
+    background-color: white;
+    padding: 20px 5%;
+    margin: auto;
+    box-shadow: 0px 4px 16px rgb(0, 0, 0, 0);
+}
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: blue;
+    font-weight: 900;
+    font-size : 18px;
+    position: relative;
+}
+.nav-links a:hover:before{
+    content: "";
+    position: absolute;
+    bottom:0px ;
+    padding: 2px;
+    left: 0;
+    width: 100%;
+    border-bottom: solid black ;
+}
+
+.menu{
+    display:none ;
+}
+.hero{
+    background-color: rgb(10, 167, 122);
+    min-height: 70vh;
+    background-image: url(donna.jpg);
+    background-size: cover;
+    background-blend-mode: luminosity;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.hero-content{
+    color: black;
+    text-align: center;
+    font-size: 40px;
+}
+.hero-content p{
+    color: black;
+}
+.grid-interns{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px 10vh;
+    justify-content: center;
+}
+.card{
+background-color: rgb(red, green, blue);
+padding: 30px 20px;
+margin: 20px;
+box-shadow: 0px 4px 16px black;
+line-height: 2;
+border-radius: 5%;
+}
+.card1{
+    position: relative;
+}
+.badge{
+    background-color: rgba(0, 0, 255, 0.368);
+    color: white;
+    border-radius: 5px;
+    width: 110px;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    margin-left: 275px;
+    margin-top: -90px;
+} 
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.6);
+    transition:smooth 3s ease;
+}
+.footer{
+    background-color: black;
+    text-align: center;
+    padding: 5px;
+    color: white;
+}
+.card h3{
+    color: blue;
+    animation: FadeInUp 1.5s infinite;
+}
+@keyframes FadeInUp{
+    0%{
+        opacity: 0;
+        transform: translateY(0px);
+    }
+    50%{
+        opacity: 0.5%;
+        transform: translateY(-30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(10px);
+    }
+
+}
+
+
+@media(max: 768px){
+    .nav-links{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .grid-interns{
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+    }
+    .badge{
+        margin-left: 300px;
+    }
+}
+
